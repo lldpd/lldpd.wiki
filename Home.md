@@ -47,13 +47,11 @@ Installation
 From source
 -----------
 
-Here are the current releases:
+Here is the current release:
 
- - [lldpd 0.5.2][6]: this is the current stable release
- - [lldpd 0.4.2][7]: this is the old stable release
+ - [lldpd 0.5.4][6]: this is the current stable release
 
-[6]: https://github.com/vincentbernat/lldpd/zipball/0.5.2
-[7]: https://github.com/vincentbernat/lldpd/zipball/0.4.2
+[6]: http://ftp.de.debian.org/debian/pool/main/l/lldpd/lldpd_0.5.4.orig.tar.gz
 
 You can also grab the bleeding-edge code from the git repository:
 
