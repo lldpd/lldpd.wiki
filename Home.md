@@ -49,9 +49,9 @@ From source
 
 Here is the current release:
 
- - [lldpd 0.5.4][6]: this is the current stable release
+ - [lldpd 0.5.5][6]: this is the current stable release
 
-[6]: http://ftp.de.debian.org/debian/pool/main/l/lldpd/lldpd_0.5.4.orig.tar.gz
+[6]: http://media.luffy.cx/files/lldpd/lldpd-0.5.5.tar.gz
 
 You can also grab the bleeding-edge code from the git repository:
 
