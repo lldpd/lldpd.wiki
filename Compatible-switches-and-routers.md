@@ -138,6 +138,11 @@ Enterasys
 
 Matrix-Series and Secure-Stacks also support LLDP.
 
+H3C (or newer HP series)
+------------------------
+
+H3C switches (and any HP based on an H3C system) support lldp and runs well. One thing to understand is that bpdu-drop also drops incoming lldp packages!
+
 SONMP
 =====
 
