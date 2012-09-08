@@ -50,10 +50,10 @@ From source
 Here is the current release:
 
  - [lldpd 0.5.7][6]: this is the current stable release
- - [lldpd 0.6.0][7]: this is the next stable release
+ - [lldpd 0.6.1][7]: this is the next stable release
 
 [6]: http://media.luffy.cx/files/lldpd/lldpd-0.5.7.tar.gz
-[7]: http://media.luffy.cx/files/lldpd/lldpd-0.6.0.tar.gz
+[7]: http://media.luffy.cx/files/lldpd/lldpd-0.6.1.tar.gz
 
 You can also grab the bleeding-edge code from the git repository:
 
