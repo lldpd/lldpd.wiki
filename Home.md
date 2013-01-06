@@ -79,26 +79,14 @@ lldpd is available in Debian [unstable][9] and Ubuntu [Lucid][10]. You can get r
 [9]: http://packages.debian.org/unstable/lldpd 
 [10]: http://packages.ubuntu.com/lucid/lldpd
 
-If lldpd is not present in your distribution or is too old, you can
-use one of the repository available at this URL:
-
- http://widehat.opensuse.org/repositories/home:/vbernat/
-
-For example, if you need lldpd on Debian Lenny (5.0), add the
-following line in your `/etc/apt/sources.list`:
-
-    deb http://widehat.opensuse.org/repositories/home:/vbernat/Debian_5.0/ ./
-
-Then use the following command to add the apt key to your system:
-
-     curl http://widehat.opensuse.org/repositories/home:/vbernat/Debian_5.0/Release.key | sudo apt-key add -
-
 For Redhat Enterprise Linux, Fedora, CentOS, OpenSUSE and SLES, there
-are also repositories available at the above URL. This repository uses
+are also [repositories available][11b]. This repository uses
 the [openSUSE Build Service][11]. Kudos to
-Novell for this service.
+Novell for this service. They also contain updated versions for
+Debian and Ubuntu.
 
 [11]: https://build.opensuse.org/
+[11b]: http://software.opensuse.org/download.html?project=home:vbernat&package=lldpd
 
 Usage
 ====
