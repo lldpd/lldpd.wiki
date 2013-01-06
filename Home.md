@@ -8,7 +8,7 @@ Protocol) and [CDP][2] (Cisco Discovery Protocol). The goal of LLDP is
 to provide an inter-vendor compatible mechanism to deliver Link-Layer
 notifications to adjacent network devices.
 
-lldpd is a lldp daemon for GNU/Linux and implements both reception and
+lldpd is a lldp daemon. It implements reception and
 sending. It supports both LLDP and [LLDP-MED][3] (contributed by
 Michael Hanig). It also implements an SNMP subagent for net-snmp to
 get local and remote LLDP information. The LLDP MIB is partially
@@ -19,7 +19,7 @@ real physical devices, not on bridges, vlans, etc. However, vlans can
 be mapped on the bonding device. You can bridge vlan but not add vlans
 on bridges. More complex setups may give false results.
 
-A small utility, `lldpctl`, allows to query information collected
+A small utility, `lldpcli`, allows to query information collected
 through the command line.
 
 lldpd also implements CDP (Cisco Discovery Protocol), FDP (Foundry
@@ -50,10 +50,10 @@ From source
 Here is the current release:
 
  - [lldpd 0.5.7][6]: this is the current stable release
- - [lldpd 0.6.1][7]: this is the next stable release
+ - [lldpd 0.7.0][7]: this is the next stable release
 
 [6]: http://media.luffy.cx/files/lldpd/lldpd-0.5.7.tar.gz
-[7]: http://media.luffy.cx/files/lldpd/lldpd-0.6.1.tar.gz
+[7]: http://media.luffy.cx/files/lldpd/lldpd-0.7.0.tar.gz
 
 You can also grab the bleeding-edge code from the git repository:
 
