@@ -75,7 +75,7 @@ Starting from IOS 12.2(33)SXH, [LLDP is supported][1]. Use the following command
 On each interface, you may need to accept LLDP:
 
      interface GigabitEthernet1/7
-     lldp enable
+     lldp transmit 
 
 Then, you can see the neighbors with:
 
